@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/hero.png" alt="Мастер роутера — Router Wizard">
+  <img src="hero.png" alt="Мастер роутера — Router Wizard">
 </p>
 
 <p align="center">
@@ -39,19 +39,19 @@
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/01-overview.png" width="230" alt="Обзор"><br><sub><b>Обзор</b> — сигнал, шлюз, быстрые действия</sub></td>
-    <td align="center"><img src="docs/screenshots/02-network.png" width="230" alt="Wi-Fi сети"><br><sub><b>Wi-Fi сети</b> — канал, диапазон, защита</sub></td>
-    <td align="center"><img src="docs/screenshots/03-signal.png" width="230" alt="Анализ каналов"><br><sub><b>Каналы</b> — загруженность и рекомендация</sub></td>
+    <td align="center"><img src="01-overview.png" width="230" alt="Обзор"><br><sub><b>Обзор</b> — сигнал, шлюз, быстрые действия</sub></td>
+    <td align="center"><img src="02-network.png" width="230" alt="Wi-Fi сети"><br><sub><b>Wi-Fi сети</b> — канал, диапазон, защита</sub></td>
+    <td align="center"><img src="03-signal.png" width="230" alt="Анализ каналов"><br><sub><b>Каналы</b> — загруженность и рекомендация</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/04-speed-test.png" width="230" alt="Тест скорости"><br><sub><b>Тест скорости</b> — пинг, приём, отдача, история</sub></td>
-    <td align="center"><img src="docs/screenshots/05-tools.png" width="230" alt="Все инструменты"><br><sub><b>Все инструменты</b> — диагностика, DNS, порты, бренды</sub></td>
-    <td align="center"><img src="docs/screenshots/06-diagnostics.png" width="230" alt="Диагностика"><br><sub><b>Диагностика</b> — где узкое место</sub></td>
+    <td align="center"><img src="04-speed-test.png" width="230" alt="Тест скорости"><br><sub><b>Тест скорости</b> — пинг, приём, отдача, история</sub></td>
+    <td align="center"><img src="05-tools.png" width="230" alt="Все инструменты"><br><sub><b>Все инструменты</b> — диагностика, DNS, порты, бренды</sub></td>
+    <td align="center"><img src="06-diagnostics.png" width="230" alt="Диагностика"><br><sub><b>Диагностика</b> — где узкое место</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/07-security.png" width="230" alt="Безопасность Wi-Fi"><br><sub><b>Безопасность</b> — оценка защиты из 100</sub></td>
-    <td align="center"><img src="docs/screenshots/09-brands.png" width="230" alt="Бренды и пароли"><br><sub><b>Бренды</b> — адрес панели и заводской вход</sub></td>
-    <td align="center"><img src="docs/screenshots/08-settings.png" width="230" alt="Настройки"><br><sub><b>Настройки</b> — тема, акцент, язык, размер текста</sub></td>
+    <td align="center"><img src="07-security.png" width="230" alt="Безопасность Wi-Fi"><br><sub><b>Безопасность</b> — оценка защиты из 100</sub></td>
+    <td align="center"><img src="09-brands.png" width="230" alt="Бренды и пароли"><br><sub><b>Бренды</b> — адрес панели и заводской вход</sub></td>
+    <td align="center"><img src="08-settings.png" width="230" alt="Настройки"><br><sub><b>Настройки</b> — тема, акцент, язык, размер текста</sub></td>
   </tr>
 </table>
 </div>
